@@ -411,9 +411,7 @@ a.btn { display: inline-block; text-decoration: none; }
     <section id="contact" class="contact"><h2>Contact</h2><p>Hiring? Get in touch by email or LinkedIn.</p><div class="mail"><span class="lbl">Email</span><code id="email">manikumarjha13@gmail.com</code><button class="btn" type="button" data-copy="email">Copy</button></div><div class="mail"><span class="lbl">LinkedIn</span><code id="linkedin">https://www.linkedin.com/in/mani-jha</code><a class="btn" href="https://www.linkedin.com/in/mani-jha/" target="_blank" rel="noopener">Open</a></div></section>
 
     <footer>© <span id="year">2026</span> Your Name</footer>
-    <div class="switch" id="switch" hidden><span>Owner view</span><span class="cur" aria-current="page">Biotech</span><a href="https://claude.ai/artifact/T1LpZJjpgLoG5jkYGUnTAM" target="_blank" rel="noopener">Web3</a></div>
-  </main>
-</div>
+    
 
 <script>
 (function () {
@@ -764,15 +762,7 @@ a.btn { display: inline-block; text-decoration: none; }
     place();
   })();
 
-  /* ---------- owner-only switcher: shown only when the owner is viewing ---------- */
-  try {
-    if (window.claude && claude.use) {
-      claude.use('user').then(function (u) {
-        if (!u || !u.isOwner) return;
-        return Promise.resolve(u.isOwner()).then(function (o) { if (o) document.getElementById('switch').hidden = false; });
-      }).catch(function () {});
-    }
-  } catch (e) {}
+ 
 
   /* ---------- text motion (skipped for reduced motion) ---------- */
   if (still) return;
